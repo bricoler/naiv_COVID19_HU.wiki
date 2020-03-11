@@ -1,0 +1,1 @@
+Naiv_COVID19_HU comments page
